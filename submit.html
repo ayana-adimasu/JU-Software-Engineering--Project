@@ -11,12 +11,60 @@
 <body>
   <div id="site-header"></div>
   <main class="container page-shell">
-    <section class="empty-state">
-      <p class="eyebrow">Assigned task: BI1</p>
-      <h1>Submit an opportunity</h1>
-      <p>Starter shell created. The assigned page owner should implement this page's task here.</p>
-      <a class="button button-secondary" href="index.html">Back home</a>
-    </section>
+  <section class="submit-section">
+  <p class="eyebrow">Assigned task: BI1</p>
+
+  <h1>Submit an Opportunity</h1>
+
+  <p>
+    Share internships, scholarships, jobs, training
+    and other opportunities with Jimma University students.
+  </p>
+
+  <form id="opportunity-form">
+
+    <label for="title">Opportunity Title</label>
+    <input type="text" id="title" name="title"
+           placeholder="Enter opportunity title" required>
+
+    <label for="category">Category</label>
+    <select id="category" name="category" required>
+      <option value="">Select category</option>
+      <option value="internship">Internship</option>
+      <option value="job">Job</option>
+      <option value="scholarship">Scholarship</option>
+      <option value="training">Training</option>
+      <option value="competition">Competition</option>
+      <option value="research">Research</option>
+    </select>
+
+    <label for="organization">Organization</label>
+    <input type="text" id="organization" name="organization"
+           placeholder="Enter organization name" required>
+
+    <label for="description">Description</label>
+    <textarea id="description" name="description"
+              placeholder="Describe the opportunity" required></textarea>
+
+    <label for="location">Location</label>
+    <input type="text" id="location" name="location"
+           placeholder="Enter location" required>
+
+    <label for="deadline">Application Deadline</label>
+    <input type="date" id="deadline" name="deadline" required>
+
+    <label for="link">Application Link</label>
+    <input type="url" id="link" name="link"
+           placeholder="https://example.com" required>
+
+    <button type="submit" class="button">
+      Submit Opportunity
+    </button>
+
+  </form>
+
+  <a class="button button-secondary" href="index.html">Back home</a>
+</section>
   </main>
   <div id="site-footer"></div>
 </body>
