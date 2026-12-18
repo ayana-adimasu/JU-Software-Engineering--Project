@@ -1,23 +1,148 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Opportunity details | JU Opportunity Hub</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/data.js" defer></script>
-  <script src="js/layout.js" defer></script>
-</head>
-<body>
-  <div id="site-header"></div>
-  <main class="container page-shell">
-    <section class="empty-state">
-      <p class="eyebrow">Assigned task: BE1</p>
-      <h1>Opportunity details</h1>
-      <p>Starter shell created. The assigned page owner should implement this page's task here.</p>
-      <a class="button button-secondary" href="index.html">Back home</a>
-    </section>
-  </main>
-  <div id="site-footer"></div>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Opportunity Details | JU Opportunity Hub</title>
+
+    <!-- Shared website styling -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Details page styling -->
+    <link rel="stylesheet" href="css/details.css" />
+
+    <!-- Shared JavaScript files -->
+    <script src="js/data.js" defer></script>
+    <script src="js/layout.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Website Header -->
+    <div id="site-header"></div>
+
+    <main class="container details-page">
+      <!-- Breadcrumb Navigation -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="opportunities.html">Opportunities</a>
+        <span>/</span>
+        <span>Details</span>
+      </nav>
+
+      <!-- Opportunity Header -->
+      <section class="details-hero">
+        <div class="hero-content">
+          <span class="category-badge"> Internship </span>
+
+          <h1>Software Engineering Internship</h1>
+
+          <p class="organization-name">
+            <span class="info-icon">🏢</span>
+            Example Technology
+          </p>
+
+          <p class="hero-description">
+            An opportunity for aspiring software engineers to gain practical
+            experience, improve their technical skills, and work on real-world
+            software development projects.
+          </p>
+        </div>
+      </section>
+
+      <!-- Main Details Layout -->
+      <div class="details-layout">
+        <!-- Left: Opportunity Information -->
+        <section class="details-main">
+          <div class="details-card">
+            <h2>About This Opportunity</h2>
+
+            <p>
+              This internship provides students with an opportunity to develop
+              their software engineering skills through practical experience and
+              collaboration.
+            </p>
+
+            <p>
+              Participants will have the chance to learn about software
+              development practices, problem-solving, teamwork, and building
+              useful digital solutions.
+            </p>
+          </div>
+
+          <div class="details-card">
+            <h2>What You Will Gain</h2>
+
+            <ul class="benefits-list">
+              <li>Practical software development experience</li>
+              <li>Improved programming and problem-solving skills</li>
+              <li>Experience working with a development team</li>
+              <li>Opportunity to build your professional portfolio</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Right: Important Information -->
+        <aside class="details-sidebar">
+          <div class="details-card information-card">
+            <h2>Opportunity Information</h2>
+
+            <div class="information-item">
+              <span class="information-label"> 📍 Location </span>
+
+              <strong>Jimma / Remote</strong>
+            </div>
+
+            <div class="information-item">
+              <span class="information-label"> 📅 Application Deadline </span>
+
+              <strong>February 15, 2027</strong>
+            </div>
+
+            <div class="information-item">
+              <span class="information-label"> 🏷️ Category </span>
+
+              <strong>Internship</strong>
+            </div>
+
+            <div class="information-item">
+              <span class="information-label"> ✓ Status </span>
+
+              <span class="status-badge"> Approved </span>
+            </div>
+
+            <a
+              href="https://example.com/apply"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button apply-button"
+            >
+              Apply Now →
+            </a>
+
+            <a
+              href="opportunities.html"
+              class="button button-secondary back-button"
+            >
+              ← Back to Opportunities
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Helpful Notice -->
+      <section class="details-notice">
+        <span class="notice-icon">💡</span>
+
+        <p>
+          Make sure to review the opportunity requirements and application
+          deadline before applying.
+        </p>
+      </section>
+    </main>
+
+    <!-- Website Footer -->
+    <div id="site-footer"></div>
+  </body>
 </html>
