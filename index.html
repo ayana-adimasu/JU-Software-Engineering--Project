@@ -6,19 +6,76 @@
   <meta name="description" content="Find opportunities for Jimma University students.">
   <title>JU Opportunity Hub</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
   <script src="js/data.js" defer></script>
   <script src="js/layout.js" defer></script>
+  <script src="js/home.js" defer></script>
 </head>
 <body>
   <div id="site-header"></div>
-  <main class="container page-shell">
-    <section class="empty-state">
-      <p class="eyebrow">Starter page</p>
-      <h1>Welcome to JU Opportunity Hub</h1>
-      <p>The shared project foundation is ready. The Home page owner can now build the hero, category cards, and latest opportunities here.</p>
-      <a class="button" href="opportunities.html">Browse opportunities</a>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Jimma University</p>
+        <h1>Find the opportunities you might be missing</h1>
+        <p class="hero-text">
+          Internships, jobs, scholarships, training, competitions, and research
+          programs for JU students, all in one place.
+        </p>
+        <div class="hero-buttons">
+          <a class="button" href="opportunities.html">Browse opportunities</a>
+          <a class="button button-secondary" href="about.html">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category cards -->
+    <section class="home-section">
+      <div class="container">
+        <h2>Browse by category</h2>
+        <p>Choose a category to see matching opportunities.</p>
+        <div class="grid category-grid">
+          <a class="card category-card" href="opportunities.html?category=internship">
+            <h3>Internships</h3>
+            <p>Gain practical experience.</p>
+          </a>
+          <a class="card category-card" href="opportunities.html?category=job">
+            <h3>Jobs</h3>
+            <p>Start your career.</p>
+          </a>
+          <a class="card category-card" href="opportunities.html?category=scholarship">
+            <h3>Scholarships</h3>
+            <p>Support your studies.</p>
+          </a>
+          <a class="card category-card" href="opportunities.html?category=training">
+            <h3>Training</h3>
+            <p>Build new skills.</p>
+          </a>
+          <a class="card category-card" href="opportunities.html?category=competition">
+            <h3>Competitions</h3>
+            <p>Show your talent.</p>
+          </a>
+          <a class="card category-card" href="opportunities.html?category=research">
+            <h3>Research</h3>
+            <p>Explore and discover.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest opportunities (filled in by js/home.js) -->
+    <section class="home-section">
+      <div class="container">
+        <h2>Latest opportunities</h2>
+        <p>Recently added opportunities for students.</p>
+        <div id="latest-list" class="grid"></div>
+        <p class="see-all"><a href="opportunities.html">See all opportunities &rarr;</a></p>
+      </div>
     </section>
   </main>
+
   <div id="site-footer"></div>
 </body>
 </html>

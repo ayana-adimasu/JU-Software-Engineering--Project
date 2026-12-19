@@ -1,0 +1,126 @@
+/* Home page styles (Ayana) */
+
+.hero {
+  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
+  padding-block: clamp(3rem, 8vw, 6rem);
+}
+
+.hero-content > * {
+  max-width: 760px;
+}
+
+.hero .eyebrow {
+  color: var(--color-accent);
+  margin: 0;
+}
+
+.hero h1 {
+  color: #ffffff;
+  margin: .5rem 0 1rem;
+}
+
+.hero-text {
+  color: #d9e8e1;
+  font-size: 1.1rem;
+  margin: 0 0 1.5rem;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.hero .button {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.hero .button:hover {
+  background: #f0b45a;
+  color: var(--color-text);
+}
+
+.hero .button-secondary {
+  background: transparent;
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.hero .button-secondary:hover {
+  background: rgba(255, 255, 255, .15);
+  color: #ffffff;
+}
+
+.home-section {
+  padding-block: clamp(2rem, 5vw, 3.5rem);
+}
+
+.home-section h2 {
+  margin: 0 0 .25rem;
+}
+
+.home-section .grid {
+  margin-top: 1.25rem;
+}
+
+.category-card {
+  display: block;
+  text-decoration: none;
+  transition: transform .15s ease, border-color .15s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+  text-decoration: none;
+}
+
+.category-card h3 {
+  margin: 0 0 .25rem;
+  color: var(--color-primary);
+}
+
+.category-card p {
+  margin: 0;
+}
+
+.opportunity-card {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.opportunity-card h3 {
+  margin: 0;
+}
+
+.opportunity-card p {
+  margin: 0;
+}
+
+.category-badge {
+  align-self: flex-start;
+  padding: .15rem .65rem;
+  border-radius: 999px;
+  background: #eaf2ee;
+  color: var(--color-primary-dark);
+  font-size: .78rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.opportunity-deadline {
+  font-size: .9rem;
+}
+
+.opportunity-card .button {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.see-all {
+  margin-top: 1.25rem;
+  font-weight: 600;
+}
